@@ -1,0 +1,10 @@
+Hyland Job Search Results
+Search Keyword: Playwright
+Total Job Cards Found: 4
+Total Unique Job IDs Found: 4
+
+Job IDs:
+2026-14169
+2026-13977
+2026-13903
+2026-13770
